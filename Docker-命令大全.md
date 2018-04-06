@@ -1,6 +1,7 @@
 # Docker 命令大全
 ## 容器生命周期管理
 + run
+创建容器，运行命令  
 >docker run -p 3306:3306 --name mymysql -v $PWD/conf/my.cnf:/etc/mysql/my.cnf -v $PWD/logs:/logs -v $PWD/data:/mysql_data -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
 
 -p 映射端口  
@@ -14,7 +15,8 @@
 + kill
 + rm
 + pause/unpause
-+ create
++ create  
+创建容器  
 + exec
 ## 容器操作
 + ps
