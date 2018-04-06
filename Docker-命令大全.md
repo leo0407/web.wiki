@@ -3,9 +3,9 @@
 + run
 >docker run -p 3306:3306 --name mymysql -v $PWD/conf/my.cnf:/etc/mysql/my.cnf -v $PWD/logs:/logs -v $PWD/data:/mysql_data -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
 
--v目录挂载
--e初始化数据
--e database
+-v目录挂载  
+-e初始化数据  
+-e database  
 
 + start/stop/restart
 + kill
@@ -21,29 +21,29 @@
 
 + inspect
 获取容器数据
->runoob@runoob:~$ docker inspect mysql:5.6
-[
-    {
-        "Id": "sha256:2c0964ec182ae9a045f866bbc2553087f6e42bfc16074a74fb820af235f070ec",
-        "RepoTags": [
-            "mysql:5.6"
-        ],
-        "RepoDigests": [],
-        "Parent": "",
-        "Comment": "",
-        "Created": "2016-05-24T04:01:41.168371815Z",
-        "Container": "e0924bc460ff97787f34610115e9363e6363b30b8efa406e28eb495ab199ca54",
-        "ContainerConfig": {
-            "Hostname": "b0cf605c7757",
-            "Domainname": "",
-            "User": "",
-            "AttachStdin": false,
-            "AttachStdout": false,
-            "AttachStderr": false,
-            "ExposedPorts": {
-                "3306/tcp": {}
-            },
-...
+>runoob@runoob:~$ docker inspect mysql:5.6  
+[  
+    {  
+        "Id": "sha256:2c0964ec182ae9a045f866bbc2553087f6e42bfc16074a74fb820af235f070ec",  
+        "RepoTags": [  
+            "mysql:5.6"  
+        ],  
+        "RepoDigests": [],  
+        "Parent": "",  
+        "Comment": "",  
+        "Created": "2016-05-24T04:01:41.168371815Z",  
+        "Container": "e0924bc460ff97787f34610115e9363e6363b30b8efa406e28eb495ab199ca54",  
+        "ContainerConfig": {  
+            "Hostname": "b0cf605c7757",  
+            "Domainname": "",  
+            "User": "",  
+            "AttachStdin": false,  
+            "AttachStdout": false,  
+            "AttachStderr": false,  
+            "ExposedPorts": {  
+                "3306/tcp": {}  
+            },  
+...  
 
 + top
 + attach
@@ -52,8 +52,8 @@
 + wait
 + export
 + port
->runoob@runoob:~$ docker port mymysql
-3306/tcp -> 0.0.0.0:3306
+>runoob@runoob:~$ docker port mymysql  
+3306/tcp -> 0.0.0.0:3306  
 
 ## 容器rootfs命令
 + commit
