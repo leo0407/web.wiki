@@ -24,22 +24,22 @@
 + export
 + port
 ## 容器rootfs命令
-commit
-cp
-diff
++ commit
++ cp
++ diff
 ## 镜像仓库
-login
-pull
-push
-search
++ login
++ pull
++ push
++ search
 ## 本地镜像管理
-images
-rmi
-tag
-build
-history
-save
-import
-info|version
-info
-version
++ images
++ rmi
++ tag
++ build
++ history
++ save
++ import
++ info|version
++ info
++ version
