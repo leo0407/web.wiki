@@ -2,6 +2,7 @@
 ## 容器生命周期管理
 + run
 >docker run -p 3306:3306 --name mymysql -v $PWD/conf/my.cnf:/etc/mysql/my.cnf -v $PWD/logs:/logs -v $PWD/data:/mysql_data -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
+
 -v目录挂载
 -e初始化数据
 -e database
@@ -14,8 +15,10 @@
 + exec
 ## 容器操作
 + ps
+
  -a 所有容器
  -s 所有运行中的容器
+
 + inspect
 获取容器数据
 >runoob@runoob:~$ docker inspect mysql:5.6
@@ -49,6 +52,9 @@
 + wait
 + export
 + port
+>runoob@runoob:~$ docker port mymysql
+3306/tcp -> 0.0.0.0:3306
+
 ## 容器rootfs命令
 + commit
 + cp
