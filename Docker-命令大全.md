@@ -3,11 +3,12 @@
 + run
 >docker run -p 3306:3306 --name mymysql -v $PWD/conf/my.cnf:/etc/mysql/my.cnf -v $PWD/logs:/logs -v $PWD/data:/mysql_data -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
 
--p 映射端口
---name 容器名
+-p 映射端口  
+--name 容器名  
 -v目录挂载  
 -e 环境变量    
 -d 后台运行容器
+-m 内存最大值  
 
 + start/stop/restart
 + kill
